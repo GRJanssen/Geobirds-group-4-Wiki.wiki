@@ -28,6 +28,7 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 
 <img width="1759" height="571" alt="image" src="https://github.com/user-attachments/assets/0267557a-fc12-4647-b548-e72c1c9be86f" />
 
+<img width="860" height="568" alt="image" src="https://github.com/user-attachments/assets/f74f3e86-ab1b-4a5d-aa8a-05939e4f8000" />
 
 
 ## Changes/updates in the backlog
