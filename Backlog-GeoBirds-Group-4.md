@@ -51,7 +51,7 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 * Other Notes: See minutes of meetings
 <br/><br/>
 
-**Example:**
+**Empty example:**
 * Date:
 * New Task(s):
 * Completed Task(s):
