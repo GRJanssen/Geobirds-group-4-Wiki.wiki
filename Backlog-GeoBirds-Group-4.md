@@ -26,6 +26,7 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 
 ## Project Backlog
 
+<img width="1759" height="571" alt="image" src="https://github.com/user-attachments/assets/0267557a-fc12-4647-b548-e72c1c9be86f" />
 
 
 
