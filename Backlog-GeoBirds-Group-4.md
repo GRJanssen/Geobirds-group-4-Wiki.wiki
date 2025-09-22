@@ -9,9 +9,9 @@ Last update: 22 September, 2025
 
 ## Problem definition
 
-GeoBirds (slides) unclear what kind of goods are transported.
+GeoBirds' goal is to link transportation companies with empty trucks to companies who need to ship something. Right now 25% of trucks still run empty. GeoBirds tries to fill up this empty space with their product. Right now, it is unclear what kind of goods companies need to transport. That's where we come in.
 
-Goal: Classify businesses to check whether they handle any bulk product. We want to know which companies can be matched with bulk transportation companies. The goal is to classify businesses into Liquid Bulk, Solid Bulk or No Bulk.
+Goal: Classify businesses to check whether they handle any bulk product. We want to know which companies can be matched with bulk transportation companies. The goal is to classify businesses into Liquid Bulk, Solid Bulk or No Bulk, based on data from the KVK (the Dutch chamber of commerce).
 
 * Main research question: 
 
@@ -24,47 +24,61 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 
 
 
-## Project Plan
+## Project Backlog
 
-[Predict a category/class] → Classification → Logistic regression, Decision Trees, Random Forest, XGBoost, Neural Networks
-
-Inputs: business name, business/LinkedIn description, proximity to storage tanks
-
-Output: class label + probability
 
 
 
 ## Changes/updates in the backlog
 
+**22 September 2025 (Monday):**
+* New Task(s):
+* Completed Task(s):
+* Removed or Deprioritised Task(s):
+* Reasons/Context:
+* Stakeholder Feedback: We went to GeoBirds at YesDelft for a kick-off meeting. We discussed the dataset, our proposed ML pipeline, methods we and they thought were useful and other questions we had. They provided us with some tips as well.
+* Risks & Challenges: 
+* Other Notes: See minutes of meetings
+<br/><br/>
 
-Example:
+**18 September 2025 (Thursday):**
+* New Task(s): -
+* Completed Task(s): Project Setup
+* Removed or Deprioritised Task(s):
+* Reasons/Context:
+* Stakeholder Feedback:
+* Risks & Challenges: We observed some missing data points in our dataset. We decided on which to ignore/delete etc.
+* Other Notes: See minutes of meetings
+<br/><br/>
+
+**Example:**
 * Date:
 * New Task(s):
 * Completed Task(s):
-* Removed or Deprioritized Task(s):
+* Removed or Deprioritised Task(s):
 * Reasons/Context:
 * Stakeholder Feedback:
 * Risks & Challenges:
-* Other Notes:
+* Other Notes: See minutes of meetings
 
 
 
 ## Minutes of meetings
 
-* 22nd of September (on-campus):
+* **22nd of September** (on-campus):
 1. Discussed email contact with the TA regarding the midterm meeting;
 2. Started cleaning our dataset;
 3. Prepared for kick-off meeting with Benjamin from GeoBirds.
+<br/><br/>
 
-
-* 18th of September (on-campus):
+* **18th of September** (on-campus):
 1. Beginning of writing the backlog;
 2. Discussion on what our research questions should be;
 3. Figuring out what data we are going to have to use;
 4. Decided on when to have weekly meetings.
+<br/><br/>
 
-
-* 16th of September (on-campus):
+* **16th of September** (on-campus):
 1. Discussion about the GeoBirds Challenge, what is the challenge? What are the goals?
 2. Project setup: how are we going to tackle the project? When are we going to meet? etc.
 
