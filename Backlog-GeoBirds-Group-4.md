@@ -85,6 +85,7 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 
 
 ## Data
+Chamber of Commerce (KvK) dataset:
 * Company names
 * Business description (Dutch)
 * Business description (English)
