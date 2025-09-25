@@ -22,12 +22,14 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 1) "How can the companies be classified in Liquid Bulk, Solid Bulk or No Bulk using a large language model (LLM)?"
 2) "Does the addition of the feature 'proximity to storage tanks' to the Neural Network (NN) add any value to the results? Compared to only the features used for the LLM."
 
+FEEDBACK: [Also consider adding a sub-research question related to your method and results evaluation as the final step.]
 
 
 ## Project Backlog
 
 <img width="860" height="568" alt="image" src="https://github.com/user-attachments/assets/f74f3e86-ab1b-4a5d-aa8a-05939e4f8000" />
 
+FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for the next one including those that are responsible.]
 
 ## Changes/updates in the backlog
 
