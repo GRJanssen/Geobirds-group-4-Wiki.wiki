@@ -14,8 +14,7 @@ GeoBirds' goal is to link transportation companies with empty trucks to companie
 Goal: Classify businesses to check whether they handle any bulk product. We want to know which companies can be matched with bulk transportation companies. The goal is to classify businesses into Liquid Bulk, Solid Bulk or No Bulk, based on data from the KVK (the Dutch chamber of commerce).
 
 * Main research question: 
-
-"How can businesses be classified using ML techniques to check whether they handle bulk products, and if so, what kind of bulk?"
+"How can businesses be classified using ML techniques to check whether they handle bulk products by type?"
 
 * Subquestions:
 
