@@ -97,6 +97,8 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 * **29nd of September** (on-campus):
 1. Discussed cases of which the label (none, solid or liquid bulk) is uncertain
 2. Altered the keywords a bit to improve the weak labels
+3. Retrain the model
+4. First check-in meeting with the TA
 <br/><br/>
 
 * **26nd of September** (online):
