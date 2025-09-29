@@ -1,5 +1,5 @@
 # Welcome to the GeoBirds Group 4 Backlog Wiki
-Last update: 22 September, 2025
+Last update: 29 September, 2025
 
 ## Weekly Meetings
 * Sprint planning meetings: every monday at 13:30 on campus
@@ -37,8 +37,8 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 **29 September 2025 (Monday):**
 * New Task(s): 
-** Adapt the keywords to improve the weak labels : Sara & Simone
-** Run the model with the entire dataset : Thijs
+1. Adapt the keywords to improve the weak labels : Sara & Simone
+2. Run the model with the entire dataset         : Thijs
 * Completed Task(s): 2/3rd of cases are manually labeled, initial training of the model completed
 * Removed or Deprioritised Task(s): -
 * Reasons/Context: -
@@ -48,8 +48,8 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 **26 September 2025 (Friday):**
 * New Task(s): 
-> Manually label 1000 cases for the validation set : Gijs, Sara & Simone (~333 cases each)
-> Train the model on weak labels : Thijs
+1. Manually label 1000 cases for the validation set : Gijs, Sara & Simone (~333 cases each)
+2. Train the model on weak labels : Thijs
 * Completed Task(s): Initial version of model created, data cleaned, visualization finished
 * Removed or Deprioritised Task(s): -
 * Reasons/Context: -
@@ -59,9 +59,9 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 **22 September 2025 (Monday):**
 * New Task(s):
-> Cleaning the data : Simone & Sara
-> Visualizing the data (creating a map of the companies) : Gijs
-> Creating a Large Language Model & Neural Network : Thijs
+1. Cleaning the data : Simone & Sara
+2. Visualizing the data (creating a map of the companies) : Gijs
+3. Creating a Large Language Model & Neural Network : Thijs
 * Completed Task(s): exploration of ML techniques
 * Removed or Deprioritised Task(s): -
 * Reasons/Context: -
