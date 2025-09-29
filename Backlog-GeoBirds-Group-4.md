@@ -29,7 +29,7 @@ FEEDBACK: [Also consider adding a sub-research question related to your method a
 
 ## Project Backlog
 
-<img width="860" height="568" alt="image" src="https://github.com/user-attachments/assets/f74f3e86-ab1b-4a5d-aa8a-05939e4f8000" />
+<img width="1198" height="602" alt="image" src="https://github.com/user-attachments/assets/7d4acee6-23d9-4930-8542-8b56a56c5666" />
 
 FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for the next one including those that are responsible.]
 
