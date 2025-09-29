@@ -21,8 +21,10 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 
 1) "How can the companies be classified in Liquid Bulk, Solid Bulk or No Bulk using a large language model (LLM)?"
 2) "Does the addition of the feature 'proximity to storage tanks' to the Neural Network (NN) add any value to the results? Compared to only the features used for the LLM."
+3) "What are possible limitations of the methods we use and how could this be improved?
 
 FEEDBACK: [Also consider adding a sub-research question related to your method and results evaluation as the final step.]
+-> see sub-question 3
 
 
 ## Project Backlog
@@ -33,22 +35,47 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 ## Changes/updates in the backlog
 
+**29 September 2025 (Monday):**
+* New Task(s): 
+> Adapt the keywords to improve the weak labels : Sara & Simone
+> Run the model with the entire dataset : Thijs
+* Completed Task(s): 2/3rd of cases are manually labeled, initial training of the model completed
+* Removed or Deprioritised Task(s): -
+* Reasons/Context: -
+* Stakeholder Feedback: -
+* Risks & Challenges: -
+* Other Notes: See minutes of meetings
+
+**26 September 2025 (Friday):**
+* New Task(s): 
+> Manually label 1000 cases for the validation set : Gijs, Sara & Simone (~333 cases each)
+> Train the model on weak labels : Thijs
+* Completed Task(s): Initial version of model created, data cleaned, visualization finished
+* Removed or Deprioritised Task(s): -
+* Reasons/Context: -
+* Stakeholder Feedback: -
+* Risks & Challenges: -
+* Other Notes: See minutes of meetings
+
 **22 September 2025 (Monday):**
 * New Task(s):
-* Completed Task(s):
-* Removed or Deprioritised Task(s):
-* Reasons/Context:
+> Cleaning the data : Simone & Sara
+> Visualizing the data (creating a map of the companies) : Gijs
+> Creating a Large Language Model & Neural Network : Thijs
+* Completed Task(s): exploration of ML techniques
+* Removed or Deprioritised Task(s): -
+* Reasons/Context: -
 * Stakeholder Feedback: We went to GeoBirds at YesDelft for a kick-off meeting. We discussed the dataset, our proposed ML pipeline, methods we and they thought were useful and other questions we had. They provided us with some tips as well.
-* Risks & Challenges: 
+* Risks & Challenges: -
 * Other Notes: See minutes of meetings
 <br/><br/>
 
 **18 September 2025 (Thursday):**
-* New Task(s): -
+* New Task(s): Explore ML techniques we could use (all)
 * Completed Task(s): Project Setup
-* Removed or Deprioritised Task(s):
-* Reasons/Context:
-* Stakeholder Feedback:
+* Removed or Deprioritised Task(s): - 
+* Reasons/Context: - 
+* Stakeholder Feedback: - 
 * Risks & Challenges: We observed some missing data points in our dataset. We decided on which to ignore/delete etc.
 * Other Notes: See minutes of meetings
 <br/><br/>
@@ -66,6 +93,16 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 
 ## Minutes of meetings
+
+* **29nd of September** (on-campus):
+1. Discussed cases of which the label (none, solid or liquid bulk) is uncertain
+2. Altered the keywords a bit to improve the weak labels
+<br/><br/>
+
+* **26nd of September** (online):
+1. Discussed the model Thijs created
+2. Divided the cases that need to be labeled manually
+<br/><br/>
 
 * **22nd of September** (on-campus):
 1. Discussed email contact with the TA regarding the midterm meeting;
