@@ -37,8 +37,8 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 **29 September 2025 (Monday):**
 * New Task(s): 
-> * Adapt the keywords to improve the weak labels : Sara & Simone
-> * Run the model with the entire dataset : Thijs
+** Adapt the keywords to improve the weak labels : Sara & Simone
+** Run the model with the entire dataset : Thijs
 * Completed Task(s): 2/3rd of cases are manually labeled, initial training of the model completed
 * Removed or Deprioritised Task(s): -
 * Reasons/Context: -
