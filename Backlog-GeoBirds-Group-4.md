@@ -36,7 +36,7 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 ## Changes/updates in the backlog
 **7 October 2025 (Tuesday):**
 * New Task(s):
-1. Next steps (proof of concept with synthetic data + web scraping for better descriptions) Summary of what we discussed: Simone
+1. Next steps (proof of concept with synthetic data + web scraping for better descriptions), summary of what we discussed: Simone
 2. Model selection justification: Gijs
 3. Zero shot labeling: Thijs
 4. Model evaluation (training curve plot, results/scores): Thijs
