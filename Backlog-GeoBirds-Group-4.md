@@ -34,6 +34,30 @@ FEEDBACK: [Also consider adding a sub-research question related to your method a
 FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for the next one including those that are responsible.]
 
 ## Changes/updates in the backlog
+**7 October 2025 (Tuesday):**
+* New Task(s):
+1. Next steps (proof of concept with synthetic data + web scraping for better descriptions) Summary of what we discussed: Simone
+2. Model selection justification: Gijs
+3. Zero shot labeling: Thijs
+4. Model evaluation (training curve plot, results/scores): Thijs
+5.Problem definition: Sara
+*Completed Task(s): The tasks defined on Monday were done.
+* Other Notes: See minutes of meetings
+
+**6 October 2025 (Monday):**
+* New Task(s):
+1. Data Exploration: Simone
+2. Feature engineering (justification for our features): Simone
+3. Exploring cost sensitive learning: Simone
+4. Visualizing data (map) update: Gijs
+5. Weak labeling based on our own list of keywords → keywords and counts: Gijs
+6. Model training: Thijs
+7. Intermediate results: Thijs
+8. Machine learning pipeline: flow-chart of model: Sara
+9. Creating test / validation set (pie chart of distribution): Sara
+* Completed Task(s): Model was run and problem were identified and informed Benjamin about the problem of very low proportion of liquid/solid bulk classes.
+* The suggested methods from Benjamin for tackling the problem were explored
+* Other Notes: See minutes of meetings
 
 **29 September 2025 (Monday):**
 * New Task(s): 
@@ -93,6 +117,14 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 
 ## Minutes of meetings
+* **7th of October** (on-campus):
+1. Second meeting with TA
+2. Divided remaining tasks
+
+* **6th of October** (online):
+1. Discussed the results of the model Thijs created
+2. Prepared questions to ask TA and Benjamin
+2. Divided tasks for Tuesday and Friday
 
 * **29nd of September** (on-campus):
 1. Discussed cases of which the label (none, solid or liquid bulk) is uncertain
