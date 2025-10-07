@@ -160,23 +160,23 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 
 ## Choices We Made:
-**Data & Features
+**Data & Features:**
 * Use company description text as the main input feature, since other features were not informative enough.
 * Visualize company locations on a map for exploratory analysis.
 * Manually label ~1000 samples to build a reliable validation/test set.
 * Use weak labeling based on keyword lists — though performance is limited because the descriptions are not enough for finding out the classification and it can be vague.
 
-**Modeling Approach
+**Modeling Approach:**
 * Testing different strategies: weak labeling, zero-shot classification.
 * Address class imbalance (~97% “no bulk”) using class weights.
 * Build a clear, documented pipeline showing all steps.
 
-**Experiments & Improvements
+**Experiments & Improvements:**
 * Explore oversampling, SMOTE, or adding a few very clear examples of liquid/solid bulk to help the model understand the classes and assessing the effect.
 * Plan to create synthetic data (e.g., ~200 examples of fake companies with unambiguous descriptions) as a proof of concept to show the limits of our current data.
 * Plan to scrape company websites later for more detailed company descriptions — this is expected to significantly improve the model’s understanding and the quality of weak labels.
 
-**Project Management & Workflow
+**Project Management & Workflow:**
 * Maintain one main notebook containing the full pipeline, explanations, and results.
 * Track all observations, explanations, and next steps for transparency and reproducibility.
 * Keep the backlog updated, and document feedback and decisions after each meeting.
