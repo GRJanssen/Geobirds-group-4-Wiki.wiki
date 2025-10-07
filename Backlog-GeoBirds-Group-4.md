@@ -41,7 +41,7 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 3. Zero shot labeling: Thijs
 4. Model evaluation (training curve plot, results/scores): Thijs
 5. Problem definition: Sara
-* Completed Task(s): The tasks defined on Monday were done.
+* Completed Task(s): The tasks defined on Monday were done and discussed.
 * Other Notes: See minutes of meetings
 
 **6 October 2025 (Monday):**
@@ -120,11 +120,13 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 * **7th of October** (on-campus):
 1. Second meeting with TA
 2. Divided remaining tasks
+<br/><br/>
 
 * **6th of October** (online):
 1. Discussed the results of the model Thijs created
 2. Prepared questions to ask TA and Benjamin
 2. Divided tasks for Tuesday and Friday
+<br/><br/>
 
 * **29nd of September** (on-campus):
 1. Discussed cases of which the label (none, solid or liquid bulk) is uncertain
