@@ -40,8 +40,8 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 2. Model selection justification: Gijs
 3. Zero shot labeling: Thijs
 4. Model evaluation (training curve plot, results/scores): Thijs
-5. Problem definition: Sara
-* Completed Task(s): The tasks defined on Monday were done and discussed.
+5. Problem definition explanation: Sara
+* Completed Task(s): The tasks defined on Monday October 6th were done and discussed.
 * Other Notes: See minutes of meetings
 
 **6 October 2025 (Monday):**
@@ -53,7 +53,7 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 5. Weak labeling based on our own list of keywords → keywords and counts: Gijs
 6. Model training: Thijs
 7. Intermediate results: Thijs
-8. Machine learning pipeline: flow-chart of model: Sara
+8. Machine learning pipeline → flow-chart of model: Sara
 9. Creating test / validation set (pie chart of distribution): Sara
 * Completed Task(s): Model was run and problem were identified and informed Benjamin about the problem of very low proportion of liquid/solid bulk classes.
 * The suggested methods from Benjamin for tackling the problem were explored
