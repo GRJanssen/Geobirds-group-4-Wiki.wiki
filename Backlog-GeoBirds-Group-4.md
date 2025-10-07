@@ -40,8 +40,8 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 2. Model selection justification: Gijs
 3. Zero shot labeling: Thijs
 4. Model evaluation (training curve plot, results/scores): Thijs
-5.Problem definition: Sara
-*Completed Task(s): The tasks defined on Monday were done.
+5. Problem definition: Sara
+* Completed Task(s): The tasks defined on Monday were done.
 * Other Notes: See minutes of meetings
 
 **6 October 2025 (Monday):**
