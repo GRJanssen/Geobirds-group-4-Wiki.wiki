@@ -159,7 +159,7 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 
 
-## Choices We Made:
+## Choices We Made
 **Data & Features:**
 * Use company description text as the main input feature, since other features were not informative enough.
 * Visualize company locations on a map for exploratory analysis.
