@@ -1,5 +1,5 @@
 # Welcome to the GeoBirds Group 4 Backlog Wiki
-Last update: 29 September, 2025
+Last update: 07 October, 2025
 
 ## Weekly Meetings
 * Sprint planning meetings: every monday at 13:30 on campus
@@ -158,6 +158,28 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 2. Project setup: how are we going to tackle the project? When are we going to meet? etc.
 
 
+
+## Choices We Made:
+**Data & Features
+* Use company description text as the main input feature, since other features were not informative enough.
+* Visualize company locations on a map for exploratory analysis.
+* Manually label ~1000 samples to build a reliable validation/test set.
+* Use weak labeling based on keyword lists — though performance is limited because the descriptions are not enough for finding out the classification and it can be vague.
+
+**Modeling Approach
+* Testing different strategies: weak labeling, zero-shot classification.
+* Address class imbalance (~97% “no bulk”) using class weights.
+* Build a clear, documented pipeline showing all steps.
+
+**Experiments & Improvements
+* Explore oversampling, SMOTE, or adding a few very clear examples of liquid/solid bulk to help the model understand the classes and assessing the effect.
+* Plan to create synthetic data (e.g., ~200 examples of fake companies with unambiguous descriptions) as a proof of concept to show the limits of our current data.
+* Plan to scrape company websites later for more detailed company descriptions — this is expected to significantly improve the model’s understanding and the quality of weak labels.
+
+**Project Management & Workflow
+* Maintain one main notebook containing the full pipeline, explanations, and results.
+* Track all observations, explanations, and next steps for transparency and reproducibility.
+* Keep the backlog updated, and document feedback and decisions after each meeting.
 
 ## Data
 Chamber of Commerce (KvK) dataset:
