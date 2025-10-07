@@ -164,7 +164,7 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 * Use company description text as the main input feature, since other features were not informative enough.
 * Visualize company locations on a map for exploratory analysis.
 * Manually label ~1000 samples to build a reliable validation/test set.
-* Use weak labeling based on keyword lists — though performance is limited because the descriptions are not enough for finding out the classification and it can be vague.
+* Use weak labeling based on keyword lists — though performance is limited because the descriptions are not sufficient for determining the classification and can be vague.
 
 **Modeling Approach:**
 * Testing different strategies: weak labeling, zero-shot classification.
