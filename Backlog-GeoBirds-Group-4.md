@@ -54,7 +54,7 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 6. Model training: Thijs
 7. Intermediate results: Thijs
 8. Machine learning pipeline → flow-chart of model: Sara
-9. Creating test / validation set (pie chart of distribution): Sara
+9. Creating test / validation set visualization (pie chart of distribution): Sara
 * Completed Task(s): Model was run and problem were identified and informed Benjamin about the problem of very low proportion of liquid/solid bulk classes.
 * The suggested methods from Benjamin for tackling the problem were explored
 * Other Notes: See minutes of meetings
