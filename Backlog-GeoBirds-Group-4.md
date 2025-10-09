@@ -1,5 +1,5 @@
 # Welcome to the GeoBirds Group 4 Backlog Wiki
-Last update: 07 October, 2025
+Last update: 09 October, 2025
 
 ## Weekly Meetings
 * Sprint planning meetings: every monday at 13:30 on campus
@@ -34,6 +34,15 @@ FEEDBACK: [Also consider adding a sub-research question related to your method a
 FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for the next one including those that are responsible.]
 
 ## Changes/updates in the backlog
+**9 October 2025 (Thursday):**
+* New Task(s):
+1. Create presentation slides of Problem Introduction, Data Exploration: Gijs
+2. Create presentation slides of Method, Pipeline: Sara
+3. Create presentation slides of Progress: Thijs
+4. Create presentation slides of Results, Struggles, Next Steps: Simone
+* Completed Task(s): The tasks defined on Tuesday October 7th were finished and discussed.
+* Other Notes: See minutes of meetings
+
 **7 October 2025 (Tuesday):**
 * New Task(s):
 1. Next steps (proof of concept with synthetic data + web scraping for better descriptions), summary of what was discussed: Simone
@@ -117,9 +126,14 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 
 ## Minutes of meetings
+* **9th of October** (online):
+1. Meeting in which we discussed what is needed for the presentation
+2. Divided remaining tasks concerning the presentation
+<br/><br/>
+
 * **7th of October** (on-campus):
-1. Second meeting with TA - prepared questions were asked and discussed what is needed for presentation.
-2. Divided remaining tasks
+1. Second meeting with TA - prepared questions were asked and discussed what is needed for presentation
+2. Divided remaining tasks for the main notebook
 <br/><br/>
 
 * **6th of October** (online):
