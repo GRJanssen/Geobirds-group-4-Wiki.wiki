@@ -1,5 +1,5 @@
 # Welcome to the GeoBirds Group 4 Backlog Wiki
-Last update: 09 October, 2025
+Last update: 13 October, 2025
 
 ## Weekly Meetings
 * Sprint planning meetings: every monday at 13:30 on campus
@@ -34,6 +34,20 @@ FEEDBACK: [Also consider adding a sub-research question related to your method a
 FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for the next one including those that are responsible.]
 
 ## Changes/updates in the backlog
+
+**13 October 2025 (Monday):**
+* New Task(s):
+1. Update backlog, upload midterm presentation slides, revalidate 1/3 of the validation dataset: Gijs
+2. Write feedback report, revalidate 1/3 of the validation dataset: Simone
+3. Do research on website scraping, revalidate 1/3 of the validation dataset: Sara
+4. Run the model with only dutch descriptions, add extra output column (mixed freight): Thijs
+* Other Notes: See minutes of meetings
+
+** 10 October 2025 (Friday): Midterm Meeting**
+* Completed Task(s): The tasks defined on Tuesday October 9th were finished.
+* Stakeholder Feedback: See feedback report midterm meeting in our Geobirds Backlog
+* Other Notes: See minutes of meetings
+
 **9 October 2025 (Thursday):**
 * New Task(s):
 1. Create presentation slides of Problem Introduction, Data Exploration: Gijs
@@ -126,6 +140,19 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 
 
 ## Minutes of meetings
+* **13th of October** (online):
+1. Meeting in which we discussed the feedback on the midterm presentation
+2. Discussed our plan of action for the last 2 sprints
+3. Discussed what tasks were necessary to improve our model
+2. Divided tasks concerning model improvement, data validation, etc.
+<br/><br/>
+
+* **10th of October** (on-campus):
+1. Midterm meeting in which we presented our progress to the teachers, TA's and Benjamin from Geobirds
+2. We received a lot of useful feedback which we will use to improve our model during the last 2 sprints
+3. A full report on the feedback that was given can be read in our Geobirds repository
+<br/><br/>
+
 * **9th of October** (online):
 1. Meeting in which we discussed what is needed for the presentation
 2. Divided remaining tasks concerning the presentation
