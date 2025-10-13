@@ -23,15 +23,10 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 2) "Does the addition of the feature 'proximity to storage tanks' to the Neural Network (NN) add any value to the results? Compared to only the features used for the LLM."
 3) "What are possible limitations of the methods we use and how could this be improved?
 
-FEEDBACK: [Also consider adding a sub-research question related to your method and results evaluation as the final step.]
--> see sub-question 3
-
 
 ## Project Backlog
 
 <img width="1167" height="660" alt="image" src="https://github.com/user-attachments/assets/1bfd8704-b300-46a5-897c-40d046c39b07" />
-
-FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for the next one including those that are responsible.]
 
 ## Changes/updates in the backlog
 
