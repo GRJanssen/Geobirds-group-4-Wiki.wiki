@@ -43,7 +43,7 @@ FEEDBACK: [On your sprints, have a repository of handled and assigned tasks for 
 4. Run the model with only dutch descriptions, add extra output column (mixed freight): Thijs
 * Other Notes: See minutes of meetings
 
-** 10 October 2025 (Friday): Midterm Meeting**
+**10 October 2025 (Friday): Midterm Meeting**
 * Completed Task(s): The tasks defined on Tuesday October 9th were finished.
 * Stakeholder Feedback: See feedback report midterm meeting in our Geobirds Backlog
 * Other Notes: See minutes of meetings
