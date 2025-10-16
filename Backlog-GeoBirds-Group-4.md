@@ -232,7 +232,8 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 * Track all observations, explanations, and next steps for transparency and reproducibility.
 * Keep the backlog updated, and document feedback and decisions after each meeting.
 
-**Challenges we faced/are currently facing:**
+## Challenges 
+This section describes the past and current challenges that are faced during this project. They are listed in chronological order:
 * When trying to visualise the dataset, there wasn't much to visualise since the dataset is mostly qualitative. Therefore, the visualisation of the dataset is very minimal.
 * The dataset does not provide enough information on what kind of bulk companies are transporting, causing the weak labels to not be accurate. Therefore, the model has a hard time to train itself on the dataset. As a mitigation of this problem, scraping the company websites is proposed, as well as running the model on the Dutch descriptions only, since the English descriptions might confuse the model instead of add anything since these descriptions are so vague.
 * When validating the dataset, companies which transport multiple kinds of bulk (no and/or solid and/or liquid) were found. Since at the beginning of the project the decision was made to classify companies into 1 category, this resulted in a new challenge. Besides the validation set, the model obviously experienced the same problem. A mitigation measure was taken, which was to add another output column to the model (mixed bulk), which allows for companies which are now more likely to be classified as no bulk to be classified as mixed bulk, which might add to the accuracy of the model.
