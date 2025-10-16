@@ -226,6 +226,11 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 * Track all observations, explanations, and next steps for transparency and reproducibility.
 * Keep the backlog updated, and document feedback and decisions after each meeting.
 
+**Challenges we faced/are currently facing:
+* When trying to visualise the dataset, there wasn't much to visualise since the dataset is mostly qualitative.
+* The dataset does not provide enough information on what kind of bulk companies are transporting, causing the weak labels to not be accurate. Therefore, the model has a hard time to train itself on the dataset.
+* When validating the dataset, companies which transport multiple kinds of bulk (no and/or solid and/or liquid) were found. Since at the beginning of the project the decision was made to classify companies into 1 category, this resulted in a new challenge. Besides the validation set, the model obviously experienced the same problem.
+
 ## Data
 Chamber of Commerce (KvK) dataset:
 * Company names
