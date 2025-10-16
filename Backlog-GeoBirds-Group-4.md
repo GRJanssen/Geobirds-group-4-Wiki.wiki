@@ -1,5 +1,5 @@
 # Welcome to the GeoBirds Group 4 Backlog Wiki
-Last update: 13 October, 2025
+Last update: 16 October, 2025
 
 ## Weekly Meetings
 * Sprint planning meetings: every monday at 13:30 on campus
@@ -29,6 +29,9 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 <img width="1167" height="660" alt="image" src="https://github.com/user-attachments/assets/1bfd8704-b300-46a5-897c-40d046c39b07" />
 
 ## Changes/updates in the backlog
+**14 October 2025 (Tuesday):**
+* Reasons/Context: Catchup meeting about projectmanagemen
+* Other Notes: See minutes of meetings
 
 **13 October 2025 (Monday):**
 * New Task(s):
@@ -135,11 +138,17 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 
 
 ## Minutes of meetings
+* **14th of October** (on-campus):
+1. Catchup meeting with Mahnam regarding our progress regarding our teamwork and projectmanagement
+2. Discussed how we all felt the project is going and if we are happy with how we work as a team
+3. Conclusion was that we are happy with the progress and the way we manage the project
+<br/><br/>
+
 * **13th of October** (online):
 1. Meeting in which we discussed the feedback on the midterm presentation
 2. Discussed our plan of action for the last 2 sprints
 3. Discussed what tasks were necessary to improve our model
-2. Divided tasks concerning model improvement, data validation, etc.
+4. Divided tasks concerning model improvement, data validation, etc.
 <br/><br/>
 
 * **10th of October** (on-campus):
