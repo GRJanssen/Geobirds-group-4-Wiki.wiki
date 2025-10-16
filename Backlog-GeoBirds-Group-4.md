@@ -30,6 +30,11 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 
 ## Changes/updates in the backlog
 **14 October 2025 (Tuesday):**
+* New Task(s):
+1. Update backlog, add past and current challenges to main notebook and backlog: Gijs
+2. Add information to the main notebook about web scraping and training the model on dutch descriptions only: Simone
+3. Dive further into optimising the web scraping and cleaning the output of the web scraping: Sara
+4. Modify the model to be able to classify mixed bulk as well, and run the model including the web scraping data: Thijs
 * Reasons/Context: Catchup meeting about projectmanagemen
 * Other Notes: See minutes of meetings
 
@@ -52,7 +57,7 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 2. Create presentation slides of Method, Pipeline: Sara
 3. Create presentation slides of Progress: Thijs
 4. Create presentation slides of Results, Struggles, Next Steps: Simone
-* Completed Task(s): The tasks defined on Tuesday October 7th were finished and discussed.
+* Completed Task(s): The tasks defined on Tuesday October 7th were finished and discussed
 * Other Notes: See minutes of meetings
 
 **7 October 2025 (Tuesday):**
@@ -142,6 +147,7 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 1. Catchup meeting with Mahnam regarding our progress regarding our teamwork and projectmanagement
 2. Discussed how we all felt the project is going and if we are happy with how we work as a team
 3. Conclusion was that we are happy with the progress and the way we manage the project
+4. After the catchup meeting, we discussed next steps and divided new tasks concerning model improvement and updating the main notebook
 <br/><br/>
 
 * **13th of October** (online):
