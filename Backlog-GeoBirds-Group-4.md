@@ -35,7 +35,7 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 2. Add information to the main notebook about web scraping and training the model on dutch descriptions only: Simone
 3. Dive further into optimising the web scraping and cleaning the output of the web scraping: Sara
 4. Modify the model to be able to classify mixed bulk as well, and run the model including the web scraping data: Thijs
-* Reasons/Context: Catchup meeting about projectmanagemen
+* Reasons/Context: Catchup meeting about projectmanagement
 * Other Notes: See minutes of meetings
 
 **13 October 2025 (Monday):**
