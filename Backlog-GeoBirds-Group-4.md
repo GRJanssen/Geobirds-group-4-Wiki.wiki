@@ -1,5 +1,5 @@
 # Welcome to the GeoBirds Group 4 Backlog Wiki
-Last update: 16 October, 2025
+Last update: 21 October, 2025
 
 ## Weekly Meetings
 * Sprint planning meetings: every monday at 13:30 on campus
@@ -29,12 +29,28 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 <img width="1167" height="660" alt="image" src="https://github.com/user-attachments/assets/1bfd8704-b300-46a5-897c-40d046c39b07" />
 
 ## Changes/updates in the backlog
+**21 October 2025 (Tuesday)**
+* Date:
+* New Task(s):
+1. Add AI Statement, check of main notebook is consistent, update backlog, email TA's: Gijs
+2. Manually relabel uncertain classifications after training once, create table and barplot of all model results: Simone
+3. Write proof of concept data subset, visualise results (learning curve and F1 scores): Sara
+4. Training the last models (manual relabel, mixed labels), put all results in main notebook: Thijs
+5. Read assessment rubric
+* Other Notes: See minutes of meetings
+
+**17 October 2025 (Friday)**
+* Completed Task(s): The tasks defined on Tuesday October 14th were finished.
+* Reasons/Context: Check-in meeting with TA's
+* Other Notes: See minutes of meetings
+
 **14 October 2025 (Tuesday):**
 * New Task(s):
 1. Update backlog, add past and current challenges to main notebook and backlog: Gijs
 2. Add information to the main notebook about web scraping and training the model on dutch descriptions only: Simone
 3. Dive further into optimising the web scraping and cleaning the output of the web scraping: Sara
 4. Modify the model to be able to classify mixed bulk as well, and run the model including the web scraping data: Thijs
+* Completed Task(s): The tasks defined on Monday October 13th were finished.
 * Reasons/Context: Catchup meeting about projectmanagement
 * Other Notes: See minutes of meetings
 
@@ -44,6 +60,7 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 2. Write feedback report, revalidate 1/3 of the validation dataset: Simone
 3. Do research on website scraping, revalidate 1/3 of the validation dataset: Sara
 4. Run the model with only dutch descriptions, add extra output column (mixed freight): Thijs
+* Completed Task(s): The tasks defined on Friday October 10th were finished.
 * Other Notes: See minutes of meetings
 
 **10 October 2025 (Friday): Midterm Meeting**
@@ -143,6 +160,18 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 
 
 ## Minutes of meetings
+* **21st of October** (online):
+1. Meeting with project team, discussing latest results
+2. We discussed the last steps we could take to improve the model and our project results
+3. We divided new tasks concerning updating the main notebook and running the last models
+<br/><br/>
+
+* **17th of October** (online):
+1. Weekly check-in meeting with Jingkun & Xuejiao, regarding our progress and the models we are training at the moment
+2. We discussed the current model results
+3. Xuejiao suggested to create an extra stap after the first model training, in which we manually adjust uncertain labels to the correct ones, and then train the model again
+<br/><br/>
+
 * **14th of October** (on-campus):
 1. Catchup meeting with Mahnam regarding our progress regarding our teamwork and projectmanagement
 2. Discussed how we all felt the project is going and if we are happy with how we work as a team
