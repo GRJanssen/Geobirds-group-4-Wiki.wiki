@@ -1,5 +1,5 @@
 # Welcome to the GeoBirds Group 4 Backlog Wiki
-Last update: 21 October, 2025
+Last update: 27 October, 2025
 
 ## Weekly Meetings
 * Sprint planning meetings: every monday at 13:30 on campus
@@ -29,8 +29,17 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 <img width="1167" height="660" alt="image" src="https://github.com/user-attachments/assets/1bfd8704-b300-46a5-897c-40d046c39b07" />
 
 ## Changes/updates in the backlog
+**27 October 2025 (Monday)**
+* New Task(s):
+1. Update the read.me file, write a part of the discussion, update the backlog, email Benjamin: Gijs
+2. Write the conclusion, rename weak label model, finish final results table: Simone
+3. Write a part of the discussion, update the barchart with final results: Sara
+4. Add final results to the main notebook, create weak labels on the validation set, add to discussion: Thijs
+* Completed Task(s): The tasks defined on Tuesday October 21st were finished.
+* Other Notes: See minutes of meetings
+
+
 **21 October 2025 (Tuesday)**
-* Date:
 * New Task(s):
 1. Add AI Statement, check of main notebook is consistent, update backlog, email TA's: Gijs
 2. Manually relabel uncertain classifications after training once, create table and barplot of all model results: Simone
@@ -160,6 +169,13 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 
 
 ## Minutes of meetings
+* **27th of October** (online):
+1. Meeting with project team, discussing latest results and performed tasks
+2. We discussed the final tasks we have to do to be ready for milestone 3
+3. We divided new tasks concerning updating the repository and finalising the main notebook
+4. We discussed how we want to tackle the final presentation
+<br/><br/>
+
 * **21st of October** (online):
 1. Meeting with project team, discussing latest results
 2. We discussed the last steps we could take to improve the model and our project results
