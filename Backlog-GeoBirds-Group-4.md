@@ -1,5 +1,5 @@
 # Welcome to the GeoBirds Group 4 Backlog Wiki
-Last update: 27 October, 2025
+Last update: 3 November, 2025
 
 ## Weekly Meetings
 * Sprint planning meetings: every monday at 13:30 on campus
@@ -29,6 +29,15 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 <img width="1167" height="660" alt="image" src="https://github.com/user-attachments/assets/1bfd8704-b300-46a5-897c-40d046c39b07" />
 
 ## Changes/updates in the backlog
+**28 October 2025 (Tuesday)**
+* New Task(s):
+1. Update backlog, create slides for problem definition and data exploration: Gijs
+2. Create slides for conclusion and discussion: Simone
+3. Create slides for methodology: Sara
+4. Create slides for results: Thijs
+* Completed Task(s): The tasks defined on Monday October 27th were finished.
+* Other Notes: See minutes of meetings
+
 **27 October 2025 (Monday)**
 * New Task(s):
 1. Update the read.me file, write a part of the discussion, update the backlog, email Benjamin: Gijs
@@ -169,6 +178,12 @@ Goal: Classify businesses to check whether they handle any bulk product. We want
 
 
 ## Minutes of meetings
+* **28th of October** (on-campus):
+1. Lecture on how to present/pitch our project by Lori Tavasszy
+2. Afterwards, we discussed how we wanted to structure our final presentation
+3. We divided the presentation into equal parts and assigned according tasks
+<br/><br/>
+
 * **27th of October** (online):
 1. Meeting with project team, discussing latest results and performed tasks
 2. We discussed the final tasks we have to do to be ready for milestone 3
